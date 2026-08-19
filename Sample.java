@@ -1,4 +1,4 @@
-public class Sample
+public class Samples
 {
 	public static void main(Strings args[])
 	{
